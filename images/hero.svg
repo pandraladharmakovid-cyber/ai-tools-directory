@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="AI Tools Directory">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b">
+        <animate attributeName="stop-color" values="#1e1b4b;#312e81;#4c1d95;#1e1b4b" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#4c1d95">
+        <animate attributeName="stop-color" values="#4c1d95;#6d28d9;#7c3aed;#4c1d95" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#0e7490;#0ea5e9;#0f172a" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#22d3ee">
+        <animate attributeName="offset" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="340" fill="url(#bg)"/>
+
+  <circle cx="460" cy="170" r="170" fill="url(#sun)">
+    <animate attributeName="r" values="150;185;150" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <g fill="#ffffff">
+    <circle cx="120" cy="70" r="3">
+      <animate attributeName="cy" values="70;48;70" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="230" cy="120" r="2.5">
+      <animate attributeName="cy" values="120;98;120" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="90" r="3">
+      <animate attributeName="cy" values="90;66;90" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="820" cy="200" r="2.5">
+      <animate attributeName="cy" values="200;178;200" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="240" r="2.5">
+      <animate attributeName="cy" values="240;218;240" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="260" r="3">
+      <animate attributeName="cy" values="260;238;260" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g>
+    <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" repeatCount="indefinite" additive="sum"/>
+    <animateTransform attributeName="transform" type="translate" values="460,0;460,0" dur="4s" repeatCount="indefinite" additive="sum"/>
+    <text x="460" y="155" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="url(#title)">AI TOOLS</text>
+    <text x="460" y="228" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="#22d3ee">DIRECTORY</text>
+  </g>
+
+  <rect x="360" y="250" width="200" height="5" rx="2.5" fill="#22d3ee">
+    <animate attributeName="width" values="120;260;120" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="400;330;400" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="460" y="300" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="500" fill="#e2e8f0" opacity="0.9">Discover · Search · Explore the AI universe</text>
+</svg>
