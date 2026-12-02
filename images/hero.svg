@@ -58,11 +58,13 @@
     </circle>
   </g>
 
-  <g>
-    <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" repeatCount="indefinite" additive="sum"/>
-    <animateTransform attributeName="transform" type="translate" values="460,0;460,0" dur="4s" repeatCount="indefinite" additive="sum"/>
-    <text x="460" y="155" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="url(#title)">AI TOOLS</text>
-    <text x="460" y="228" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="#22d3ee">DIRECTORY</text>
+  <!-- TITLE: scale about center (460,191.5) so it pulses in place -->
+  <g transform="translate(460,191.5)">
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1;1.04;1" dur="4s" repeatCount="indefinite"/>
+      <text x="0" y="-36.5" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="url(#title)">AI TOOLS</text>
+      <text x="0" y="36.5" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="68" font-weight="800" fill="#22d3ee">DIRECTORY</text>
+    </g>
   </g>
 
   <rect x="360" y="250" width="200" height="5" rx="2.5" fill="#22d3ee">
