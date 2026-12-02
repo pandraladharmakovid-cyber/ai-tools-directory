@@ -24463,6 +24463,35 @@ const tools = [
     "verificationStatus": "Verified",
     "categoryConfidence": "Existing",
     "categoryReason": "Existing master-dataset category retained."
+  },
+  {
+    "id": 1013,
+    "name": "Agent QA",
+    "canonicalName": "Agent QA",
+    "url": "https://github.com/vostride/agent-qa",
+    "category": "AI Coding & Developer Tools",
+    "status": "Community submission",
+    "duplicateStatus": "New candidate - not found in existing 1012",
+    "description": "Agent QA runs natural-language web and mobile tests from the command line and reuses execution memory to adapt to interface changes. Its current release is source-available under FSL-1.1-ALv2, with each release converting to Apache-2.0 after two years.",
+    "uses": [
+      "Web application testing",
+      "Mobile application testing",
+      "Regression testing from natural-language instructions",
+      "Automated QA in development workflows"
+    ],
+    "features": [
+      "Command-line test execution",
+      "Natural-language test definitions",
+      "Execution memory",
+      "Adaptation to interface changes",
+      "Test-result exit codes"
+    ],
+    "pricing": "No software fee for permitted use; external model, browser, or device providers may charge",
+    "platform": "CLI / MCP",
+    "source": "https://github.com/vostride/agent-qa",
+    "verificationStatus": "Verified",
+    "categoryConfidence": "High",
+    "categoryReason": "Agent QA is a developer-facing application-testing tool with documented web and mobile CLI workflows."
   }
 ];
 

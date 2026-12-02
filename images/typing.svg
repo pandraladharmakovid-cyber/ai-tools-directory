@@ -6,7 +6,7 @@
       </rect>
     </clipPath>
   </defs>
-  <text x="10" y="46" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="700" fill="#e2e8f0" clip-path="url(#reveal)">⚡ Explore 1,012 AI tools across 19 categories</text>
+  <text x="10" y="46" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="700" fill="#e2e8f0" clip-path="url(#reveal)">⚡ Explore 1,013 AI tools across 19 categories</text>
   <rect x="648" y="18" width="4" height="34" fill="#22d3ee">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>

@@ -16,7 +16,7 @@
       <animate attributeName="r" values="60;78;60" dur="3s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.6;0;0.6" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <text x="165" y="80" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff">1,012</text>
+    <text x="165" y="80" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff">1,013</text>
     <text x="165" y="115" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="600" fill="#a5b4fc">AI Tools</text>
   </g>
 
