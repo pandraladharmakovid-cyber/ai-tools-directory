@@ -1,6 +1,6 @@
 # AI Tools Directory
 
-A curated directory of **1,012 AI tools** organized across **19 categories**, making it easier to discover the right AI tool for coding, design, education, productivity, business, research, media, and more.
+A curated directory of **1,013 AI tools** organized across **19 categories**, making it easier to discover the right AI tool for coding, design, education, productivity, business, research, media, and more.
 
 🌐 **Live Website:** https://aitoolsdirectory.bytexl.live/
 
@@ -8,7 +8,7 @@ A curated directory of **1,012 AI tools** organized across **19 categories**, ma
 
 ## ✨ Features
 
-- 🔎 Search through 1,012 AI tools
+- 🔎 Search through 1,013 AI tools
 - 🗂️ Browse tools by category
 - 🔖 Bookmark favorite tools
 - 💾 Bookmarks persist using browser local storage
@@ -27,7 +27,7 @@ A curated directory of **1,012 AI tools** organized across **19 categories**, ma
 
 | Information | Details |
 |---|---:|
-| AI Tools | **1,012** |
+| AI Tools | **1,013** |
 | Categories | **19** |
 | Framework | React |
 | Build Tool | Vite |
