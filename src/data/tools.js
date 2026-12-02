@@ -1,4 +1,4 @@
-// AI Tools Directory — 1,012 records
+// AI Tools Directory — 1,014 records
 // Full categorized dataset with complete metadata.
 
 const tools = [
@@ -24492,6 +24492,33 @@ const tools = [
     "verificationStatus": "Verified",
     "categoryConfidence": "High",
     "categoryReason": "Agent QA is a developer-facing application-testing tool with documented web and mobile CLI workflows."
+  },
+  {
+    "id": 1014,
+    "name": "Orkas",
+    "canonicalName": "Orkas",
+    "url": "https://orkas.ai/?source=gh_bytexl",
+    "category": "Productivity & Collaboration",
+    "status": "Community submission",
+    "duplicateStatus": "New candidate - not found in existing 1013",
+    "description": "Orkas is a local-first desktop AI workspace. Its Commander coordinates specialist agents to work through project files and to-dos. The desktop app also supports scheduled workflows and shared project collaboration. Its open-source edition is MIT-licensed.",
+    "uses": [
+      "Coordinate project tasks",
+      "Run scheduled project workflows",
+      "Share project files and to-dos"
+    ],
+    "features": [
+      "Multi-agent task coordination",
+      "Project files and to-dos",
+      "Scheduled desktop workflows",
+      "Bring-your-own model provider"
+    ],
+    "pricing": "Free desktop app, with optional paid hosted features and provider usage charges when applicable",
+    "platform": "Desktop (macOS, Windows)",
+    "source": "https://github.com/Orkas-AI/Orkas",
+    "verificationStatus": "Verified",
+    "categoryConfidence": "High",
+    "categoryReason": "The official product documents project files, to-dos, scheduled work and team collaboration in a desktop workspace."
   }
 ];
 
