@@ -26,7 +26,7 @@
 ## 📊 By the numbers
 
 <p align="center">
-  <img src="images/stats.svg" alt="Stats: 1,013 tools, 19 categories" width="640"/>
+  <img src="images/stats.svg" alt="Stats: 1,014 tools, 19 categories" width="640"/>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@
 
 ## ✨ What it does
 
-- 🔎 **Search** all 1,013 AI tools by name, description, category, use-case & features
+- 🔎 **Search** all 1,014 AI tools by name, description, category, use-case & features
 - 🗂️ **Browse** 19 curated categories with smooth, paginated listings
 - 🔖 **Bookmark** your favorites — saved right in your browser (Local Storage)
 - 🖼️ **Logos & favicons** with graceful fallbacks when an image is missing
@@ -60,7 +60,7 @@
 | Language | JavaScript / JSX |
 | Icons | lucide-react |
 | Styling | Hand-written CSS |
-| Data | Local JavaScript dataset (1,013 tools) |
+| Data | Local JavaScript dataset (1,014 tools) |
 | Bookmarks | Browser Local Storage |
 
 ## 🚀 Run it locally
@@ -74,7 +74,7 @@ npm run preview  # preview the production build
 
 ## 🌐 Live
 
-> The directory is live at **[https://aitoolsdirectory.bytexl.live/](https://aitoolsdirectory.bytexl.live/)** — explore 1,013 tools across 19 categories in your browser right now.
+> The directory is live at **[https://aitoolsdirectory.bytexl.live/](https://aitoolsdirectory.bytexl.live/)** — explore 1,014 tools across 19 categories in your browser right now.
 
 <p align="center">
   <img src="images/arrow.svg" alt="scroll" width="60"/>
