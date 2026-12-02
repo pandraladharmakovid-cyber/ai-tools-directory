@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="60" height="60" role="img" aria-label="Scroll down">
+  <circle cx="30" cy="30" r="26" fill="none" stroke="#22d3ee" stroke-width="3">
+    <animate attributeName="r" values="22;28;22" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M20 26 L30 38 L40 26" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 -4;0 6;0 -4" dur="1.6s" repeatCount="indefinite"/>
+  </path>
+</svg>

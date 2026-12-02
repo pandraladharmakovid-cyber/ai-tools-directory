@@ -1,79 +1,89 @@
-# AI Tools Directory
+<!-- ════════════════════════════════════════════════════════════════
+     AI TOOLS DIRECTORY — ANIMATED README
+     All motion is pure SVG/SMIL so it renders live on GitHub.
+     ════════════════════════════════════════════════════════════════ -->
 
-A curated directory of **1,013 AI tools** organized across **19 categories**, making it easier to discover the right AI tool for coding, design, education, productivity, business, research, media, and more.
+<p align="center">
+  <img src="images/hero.svg" alt="AI Tools Directory" width="920"/>
+</p>
 
-🌐 **Live Website:** https://aitoolsdirectory.bytexl.live/
+<p align="center">
+  <a href="https://aitoolsdirectory.bytexl.live/">
+    <img src="images/live-pill.svg" alt="LIVE" width="130"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://aitoolsdirectory.bytexl.live/"><b>🌐 Visit the live site → https://aitoolsdirectory.bytexl.live/</b></a>
+</p>
 
----
+<p align="center">
+  <img src="images/typing.svg" alt="Typing tagline" width="760"/>
+</p>
 
-## ✨ Features
+<p align="center">
+  <img src="images/wave.svg" alt="wave" width="1200"/>
+</p>
 
-- 🔎 Search through 1,013 AI tools
-- 🗂️ Browse tools by category
-- 🔖 Bookmark favorite tools
-- 💾 Bookmarks persist using browser local storage
-- 📄 Paginated tool listings
-- 🔗 Direct links to official tool websites
-- 🖼️ Tool logos and favicon fallbacks
-- 💰 Pricing information where available
-- 🏷️ Tool categories, uses, features, and platform information
-- 📱 Responsive interface for different screen sizes
-- 🌙 Dark modern interface
-- ⚡ Fast client-side experience powered by React and Vite
+## 📊 By the numbers
 
----
+<p align="center">
+  <img src="images/stats.svg" alt="Stats: 1,013 tools, 19 categories" width="640"/>
+</p>
 
-## 📊 Directory
+<p align="center">
+  <img src="images/wave.svg" alt="wave" width="1200"/>
+</p>
 
-| Information | Details |
-|---|---:|
-| AI Tools | **1,013** |
-| Categories | **19** |
-| Framework | React |
-| Build Tool | Vite |
+## 🗂️ Categories in motion
+
+<p align="center">
+  <img src="images/categories.svg" alt="Category marquee" width="900"/>
+</p>
+
+## ✨ What it does
+
+- 🔎 **Search** all 1,013 AI tools by name, description, category, use-case & features
+- 🗂️ **Browse** 19 curated categories with smooth, paginated listings
+- 🔖 **Bookmark** your favorites — saved right in your browser (Local Storage)
+- 🖼️ **Logos & favicons** with graceful fallbacks when an image is missing
+- 💰 **Pricing** details shown wherever the source provides them
+- 🏷️ Rich **metadata**: categories, uses, features & supported platforms
+- 🔗 **Direct links** to every official tool website
+- 📱 **Responsive** layout that adapts from phone to desktop
+- 🌙 **Dark, modern UI** built for focus
+
+## 🛠️ Tech stack
+
+| Layer | Choice |
+|---|---|
+| Framework | ⚛️ React 19 |
+| Build tool | ⚡ Vite 6 |
 | Language | JavaScript / JSX |
-| Styling | CSS |
-| Data Storage | Local JavaScript dataset |
-| Bookmark Storage | Browser Local Storage |
+| Icons | lucide-react |
+| Styling | Hand-written CSS |
+| Data | Local JavaScript dataset (1,013 tools) |
+| Bookmarks | Browser Local Storage |
 
----
+## 🚀 Run it locally
 
-## 🗂️ Categories
+```bash
+npm install      # install dependencies
+npm run dev      # start the dev server (http://localhost:3000)
+npm run build    # production build into /dist
+npm run preview  # preview the production build
+```
 
-The directory currently organizes AI tools into categories including:
+## 🌐 Live
 
-- AI Coding & Developer Tools
-- AI Image & Design
-- AI Video
-- AI Audio & Voice
-- AI Agents & Automation
-- AI Assistants & Chat
-- AI Research & Knowledge
-- AI Writing & SEO
-- Education & Learning
-- Productivity & Collaboration
-- Business, Sales & Marketing AI
-- 3D, CAD, Architecture & Engineering
-- Games & Entertainment
-- Maps, Geography & Simulation
-- Lifestyle, Food, Fitness & Home
-- Assets, Media & Creative Resources
-- Marketing, Design & Content Tools
-- Utilities & Web Tools
-- Other / Needs Classification
+> The directory is live at **[https://aitoolsdirectory.bytexl.live/](https://aitoolsdirectory.bytexl.live/)** — explore 1,013 tools across 19 categories in your browser right now.
 
----
+<p align="center">
+  <img src="images/arrow.svg" alt="scroll" width="60"/>
+</p>
 
-## 🔎 Search
+<p align="center">
+  <img src="images/footer.svg" alt="footer" width="1200"/>
+</p>
 
-The search system allows users to search the directory using tool names, descriptions, categories, uses, features, and related information.
-
-For example:
-
-```text
-image generation
-coding
-video editing
-AI writing
-education
-productivity
+<p align="center">
+  <b>AI Tools Directory</b> · built with React + Vite · <a href="https://aitoolsdirectory.bytexl.live/">aitoolsdirectory.bytexl.live</a>
+</p>

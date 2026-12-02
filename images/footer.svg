@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none" role="img" aria-label="Animated footer">
+  <defs>
+    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#db2777"/>
+      <animate attributeName="x1" values="0%;100%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;200%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="40" width="1200" height="6" fill="url(#fg)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="#a5b4fc">
+    <circle cx="200" cy="80" r="4"><animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="90" r="4"><animate attributeName="cy" values="90;70;90" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="80" r="4"><animate attributeName="cy" values="80;60;80" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="90" r="4"><animate attributeName="cy" values="90;70;90" dur="5.5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

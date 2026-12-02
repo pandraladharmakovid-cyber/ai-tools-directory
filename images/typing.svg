@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 70" width="760" height="70" role="img" aria-label="Typing tagline">
+  <defs>
+    <clipPath id="reveal">
+      <rect x="0" y="0" height="70" width="0">
+        <animate attributeName="width" values="0;640;640;0" keyTimes="0;0.55;0.9;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="10" y="46" font-family="'Segoe UI',Arial,sans-serif" font-size="32" font-weight="700" fill="#e2e8f0" clip-path="url(#reveal)">⚡ Explore 1,013 AI tools across 19 categories</text>
+  <rect x="648" y="18" width="4" height="34" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
