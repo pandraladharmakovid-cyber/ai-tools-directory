@@ -24492,6 +24492,35 @@ const tools = [
     "verificationStatus": "Verified",
     "categoryConfidence": "High",
     "categoryReason": "Agent QA is a developer-facing application-testing tool with documented web and mobile CLI workflows."
+  },
+  {
+    "id": 1014,
+    "name": "Health Vietnam",
+    "canonicalName": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "Lifestyle, Food, Fitness & Home",
+    "status": "Community submission",
+    "duplicateStatus": "New candidate - not found in existing 1013",
+    "description": "Open 15-language evidence-based health reference directory paired with 41 free browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), 5 installable Agent Skills (SKILL.md), and a zero-auth Remote MCP server (37 stateless calculators). Informational only, not diagnostic.",
+    "uses": [
+      "Nutrition, macro, fiber, and WHO Asia-Pacific BMI/TDEE calculation",
+      "Lab-result and biomarker reference (HbA1c, lipids, eGFR, FIB-4)",
+      "Multilingual evidence-based health and recipe lookup (15 languages)",
+      "Zero-auth Remote MCP and Agent Skills integration for AI assistants"
+    ],
+    "features": [
+      "41 free browser-private clinical and nutrition tools",
+      "5 installable SKILL.md Agent Skills",
+      "Zero-auth Streamable HTTP Remote MCP server",
+      "OpenAPI 3.1 JSON endpoints with CORS enabled",
+      "CC BY 4.0 open directory across 8 live editions and 7 gateway locales"
+    ],
+    "pricing": "100% Free (CC BY 4.0, no account or API key required)",
+    "platform": "Web / MCP / CLI / API",
+    "source": "https://github.com/healthvietnam/healthvietnam.com",
+    "verificationStatus": "Verified",
+    "categoryConfidence": "High",
+    "categoryReason": "Provides nutrition, fitness, meal/recipe, and personal wellness calculators alongside health reference guides."
   }
 ];
 
